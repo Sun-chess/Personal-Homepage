@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="现代化响应式个人主页，展示个人介绍、项目、社交与联系方式。">
+  <title>个人主页 | 孙屿棋</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8Rykz8R+Xk5iSWU7Q6hQJ6zNf4zjW8A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="./asset/css/style.css">
+  <link rel="stylesheet" href="./asset/css/components.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar glass" aria-label="主导航">
+      <a class="logo" href="#hero">SUN<span>Portfolio</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="切换菜单">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link active" href="#hero">首页</a></li>
+        <li><a class="nav-link" href="#about">关于我</a></li>
+        <li><a class="nav-link" href="#social">社交</a></li>
+        <li><a class="nav-link" href="#skills">技能</a></li>
+        <li><a class="nav-link" href="#contact">联系我</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="切换明暗模式">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="container hero-content glass">
+        <div class="hero-avatar">
+          <img src="asset/images/my.jpg" alt="孙屿棋个人头像">
+        </div>
+        <div class="hero-text">
+          <p class="eyebrow">Hello, 我是</p>
+          <h1>孙屿棋</h1>
+          <h2>INTP-O-C</h2>
+          <p> 这个家伙还没有想好这里写什么... </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">了解我</a>
+            <a class="btn btn-outline" href="#contact">联系我</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container glass">
+        <h2 class="section-title">关于我</h2>
+        <p class="section-intro">热爱技术与创意</p>
+        <div class="about-grid">
+          <article>
+            <h3>我的历程</h3>
+            <ul class="timeline">
+              <li>
+                <span class="timeline-year">2021.9-2025.7 南昌大学 211 金融数学专业 本科</span>
+                <p>班内职务：团支书</p>
+                <p>主修课程：数学分析、高等代数、概率论、微观经济学、宏观经济学等</p>
+                <p>掌握技能：C++语言基础、python语言基础、R语言基础、MATLAB基础、Eviews基础、各类办公软件、文体活动音频软件ssp、文体活动大屏vmix、视频剪辑pr基础等</p>
+                <p>荣誉奖励：优秀学生干部、优秀共青团员、南昌大学领雁计划结业证书、南昌大学校学生会优秀部门负责人、Mathorcup高校数学建模挑战赛三等奖等</p>
+              </li>
+              <li>
+                <span class="timeline-year">2021.9-2023.9 南昌大学校学生会 部门负责人</span>
+                <p>文艺活动：举办校内各类文化体育活动，其中包括开学典礼、合唱比赛、校园歌手大赛、团体舞比赛等</p>
+                <p>校园生活：协助完成南昌大学学生代表大会、学术角、学术沙龙讲座、学生权益反馈会等</p>
+                <p>推广宣传：在对校学生会宣传方面进行微信推文制作、运用无人机和云台以及相机等工具对活动进行宣发等</p>
+                <p>技能培训：教学下届志愿者熟练使用音频软件ssp、大屏软件vmix和T3、视频软件pr和ae、修图软件ps等</p>
+              </li>
+              <li>
+                <span class="timeline-year">2023.07-2023.08 东方证券股份有限公司泉州津淮街证券营业部</span>
+                <p>岗位：业务支持岗</p>
+                <p>客户基础业务办理：担任业务支持助理，协助客户完成开户，优化办理细节，提升客户办理体验，保障业务高效落地，进行客户回访和关系维护，建立良好客情关系，提升客户粘性与留存率</p>
+                <p>财经资讯与行业研究：协助完成客户日常数据整理，每日整理财经新闻、行业报告、各公司季度报半年报年报等提炼核心财务数据、经营亮点与行业趋势，形成简易资讯摘要，辅助团队日常业务开展</p>
+                <p>线下活动策划与执行：线下与银行合作开展多场金融知识普及、金融防诈骗等公益扫盲主题活动，通过线下活动引流，精准触达目标人群，挖掘潜在意向客户，助力业务拓新与市场推广</p>
+              </li>
+              <li>
+                <span class="timeline-year">2025.07-至今</span>
+                <p>考研二战不理想，寻求工作，继续成长学习中...</p>
+              </li>
+            </ul>
+          </article>
+          <article>
+            <h3>兴趣标签</h3>
+            <div class="tag-list">
+              <span class="tag">电脑编程💻</span>
+              <span class="tag">电子游戏🎮</span>
+              <span class="tag">魔方拼图🧩</span>
+              <span class="tag">city walk🏃</span>
+              <span class="tag">摄影旅行✈️</span>
+              <span class="tag">AI 工具🔍️</span>
+              <span class="tag">猫猫🐈️</span>
+              <span class="tag">狗狗🐕️</span>
+              <span class="tag">天蝎座♏</span>
+              <span class="tag">骑行爬山</span>
+              <span class="tag">篮球🏀</span>
+              <span class="tag">足球⚽️</span>
+              <span class="tag">羽毛球网球🏸</span>
+              <span class="tag">影视剪辑🎥</span>
+              <span class="tag">单板滑雪🎿</span>
+              <span class="tag">游泳潜水🌊</span>
+              <span class="tag">intp-o-c👦</span>
+              <span class="tag">其他兴趣爱好待开发...</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="social">
+      <div class="container glass">
+        <h2 class="section-title">社交媒体</h2>
+        <div class="social-grid">
+          <a class="social-card" href="https://space.bilibili.com/1569102577/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-bilibili"></i>
+            <h3>Bilibili</h3>
+            <p>记录生活与学习</p>
+          </a>
+          <a class="social-card" href="https://weibo.com/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-weibo"></i>
+            <h3>微博</h3>
+            <p>不常用的微博</p>
+          </a>
+          <a class="social-card" href="https://xhslink.com/m/2HwTnh4KpMs/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github"></i>
+            <h3>小红书</h3>
+            <p>小小小红红红书书书📕</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container glass">
+        <h2 class="section-title">个人技能</h2>
+        <div class="skills-bubbles" role="list" aria-label="个人技能列表">
+          <span class="skill-bubble" role="listitem">Python</span>
+          <span class="skill-bubble" role="listitem">R</span>
+          <span class="skill-bubble" role="listitem">MATLAB</span>
+          <span class="skill-bubble" role="listitem">Eviews</span>
+          <span class="skill-bubble" role="listitem">C++</span>
+          <span class="skill-bubble" role="listitem">无人机</span>
+          <span class="skill-bubble" role="listitem">云台</span>
+          <span class="skill-bubble" role="listitem">摄影</span>
+          <span class="skill-bubble" role="listitem">PR</span>
+          <span class="skill-bubble" role="listitem">SSP</span>
+          <span class="skill-bubble" role="listitem">vMIX</span>
+          <span class="skill-bubble" role="listitem">微信推文制作</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container glass">
+        <h2 class="section-title">联系我</h2>
+        <p class="section-intro">欢迎合作交流，你可以通过以下方式联系我。</p>
+        <div class="contact-actions">
+          <button class="btn btn-primary modal-trigger" data-modal="emailModal"><i class="fa-solid fa-envelope"></i> 邮件联系</button>
+          <button class="btn btn-outline modal-trigger" data-modal="wechatModal"><i class="fa-brands fa-weixin"></i> 微信二维码</button>
+          <button class="btn btn-outline modal-trigger" data-modal="qqModal"><i class="fa-brands fa-qq"></i> QQ二维码</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 孙屿棋 · Personal Homepage · Built with Love</p>
+  </footer>
+
+  <div class="modal" id="emailModal" aria-hidden="true" role="dialog" aria-label="邮箱地址">
+    <div class="modal-content glass">
+      <button class="modal-close" aria-label="关闭弹窗"><i class="fa-solid fa-xmark"></i></button>
+      <h3>邮箱地址</h3>
+      <p>syqmail1029@163.com</p>
+    </div>
+  </div>
+
+  <div class="modal" id="wechatModal" aria-hidden="true" role="dialog" aria-label="微信二维码">
+    <div class="modal-content glass">
+      <button class="modal-close" aria-label="关闭弹窗"><i class="fa-solid fa-xmark"></i></button>
+      <h3>微信二维码</h3>
+      <img src="asset/images/wx.jpg" alt="微信二维码">
+    </div>
+  </div>
+
+  <div class="modal" id="qqModal" aria-hidden="true" role="dialog" aria-label="QQ二维码">
+    <div class="modal-content glass">
+      <button class="modal-close" aria-label="关闭弹窗"><i class="fa-solid fa-xmark"></i></button>
+      <h3>QQ二维码</h3>
+      <img src="asset/images/qq.jpg" alt="QQ二维码">
+    </div>
+  </div>
+
+  <script src="./asset/js/script.js"></script>
+</body>
+</html>
